@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sort — Support</title>
+<style>
+  :root {
+    --bg: #e9eded; --surface: #ffffff; --ink: #15191b;
+    --dim: #3e4749; --accent: #a8782b; --line: #d4dada;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101314; --surface: #181c1e; --ink: #eef1f1;
+      --dim: #a4adaf; --accent: #d0a05a; --line: #2a3032;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 44rem; margin: 0 auto;
+    padding-block: 4rem 6rem;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+  h1 { font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.1; margin: 0 0 .4rem; letter-spacing: -.02em; text-wrap: balance; }
+  .sub { color: var(--dim); margin: 0 0 3rem; font-size: .95rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .6rem; letter-spacing: -.01em; }
+  p, li { text-wrap: pretty; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 1.25rem 1.4rem; margin: 1.5rem 0;
+  }
+  .mail { font-size: 1.25rem; font-weight: 600; letter-spacing: -.01em; word-break: break-all; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 1.5rem; }
+  dd { margin: .35rem 0 0; color: var(--dim); }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--dim); font-size: .875rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="sub">Sort for iPhone</p>
+
+  <div class="card">
+    <p style="margin:0 0 .4rem; color: var(--dim)">Email us and we will reply:</p>
+    <p class="mail" style="margin:0"><a href="mailto:enes@yakisik.com">enes@yakisik.com</a></p>
+  </div>
+
+  <h2>Common questions</h2>
+  <dl>
+    <dt>I am stuck on a level. Is it even solvable?</dt>
+    <dd>Yes. Every one of the 1,200 levels was solved by a solver before it shipped, and the
+    same solver is inside the app &mdash; the hint button shows you a move that leads to a
+    finish. You can also add an extra tube, or undo.</dd>
+
+    <dt>Do I need to pay to finish the game?</dt>
+    <dd>No. Coins buy cosmetics and in&#8209;level helpers only. Nothing you can buy skips a
+    level, and all 1,200 can be finished without spending anything.</dd>
+
+    <dt>I lost my progress.</dt>
+    <dd>Progress lives on your device only, so reinstalling or switching phones starts you
+    over. Write to us with your App Store receipt and we will restore your coin purchases.</dd>
+
+    <dt>My purchase did not arrive.</dt>
+    <dd>Open the shop again; the app re&#8209;checks with the App Store on launch and completes
+    anything pending. If it still has not arrived, email us with the receipt.</dd>
+
+    <dt>I am colour&#8209;blind.</dt>
+    <dd>Settings &rarr; Colour&#8209;blind mode puts a distinct symbol on every colour.</dd>
+
+    <dt>How do I turn off the daily reminder?</dt>
+    <dd>Settings inside the game, or iOS Settings &rarr; Notifications &rarr; Sort.</dd>
+  </dl>
+
+  <h2>Privacy</h2>
+  <p>Sort collects no data at all. See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>Sort for iPhone</footer>
+</main>
+</body>
+</html>
